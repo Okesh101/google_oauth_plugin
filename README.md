@@ -7,21 +7,21 @@
 Contains functions to setup google oauth client
 
 
-1. `google_setup()`
+1. `google_setup(_GOOGLE_CLIENT_ID, _GOOGLE_CLIENT_SECRET)`
 
 
 Parameters:
 
 
-_GOOGLE_CLIENT_ID: User google client id gotten from .env file
+`_GOOGLE_CLIENT_ID`: User google client id gotten from .env file
 
 
-_GOOGLE_CLIENT_SECRET: User google client secret gotten from .env file
+`_GOOGLE_CLIENT_SECRET`: User google client secret gotten from .env file
 
 Returning:
 
 
-google: The object instance to interact with the oauth's internal functions
+`google`: The object instance to interact with the oauth's internal functions
 
 
 **userService.py**
@@ -29,19 +29,19 @@ google: The object instance to interact with the oauth's internal functions
 
 Contains functions to interact with google's oauth internal functions for the client
 
-1. `userinfo_from_google()`
+1. `userinfo_from_google(google)`
 
 
 Parameters: 
 
 
-google: Object instance created from `googleService.py`
+`google`: Object instance created from `googleService.py`
 
 
 Returning: 
 
 
-user_info: The user's object data returned from google's authentication via oauth.
+`user_info`: The user's object data returned from google's authentication via oauth.
            May contain (name, email, picture)
 
 
