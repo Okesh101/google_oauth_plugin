@@ -7,7 +7,7 @@
 Contains functions to setup google oauth client
 
 
-a. `google_setup(_GOOGLE_CLIENT_ID, _GOOGLE_CLIENT_SECRET)`
+- `google_setup(_GOOGLE_CLIENT_ID, _GOOGLE_CLIENT_SECRET)`
 
 
 Parameters:
@@ -29,7 +29,7 @@ Returning:
 
 Contains functions to interact with google's oauth internal functions for the client
 
-a. `userinfo_from_google(google)`
+- `userinfo_from_google(google)`
 
 
 Parameters: 
