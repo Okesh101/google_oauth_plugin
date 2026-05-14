@@ -1,13 +1,13 @@
 ## Google OAuth2.0 Functions & Files
 
 
-**googleService.py**
+**1. googleService.py**
 
 
 Contains functions to setup google oauth client
 
 
-1. `google_setup(_GOOGLE_CLIENT_ID, _GOOGLE_CLIENT_SECRET)`
+a. `google_setup(_GOOGLE_CLIENT_ID, _GOOGLE_CLIENT_SECRET)`
 
 
 Parameters:
@@ -24,12 +24,12 @@ Returning:
 `google`: The object instance to interact with the oauth's internal functions
 
 
-**userService.py**
+**2. userService.py**
 
 
 Contains functions to interact with google's oauth internal functions for the client
 
-1. `userinfo_from_google(google)`
+a. `userinfo_from_google(google)`
 
 
 Parameters: 
