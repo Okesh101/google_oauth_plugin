@@ -45,6 +45,11 @@ Returning:
            May contain (name, email, picture)
 
 
+### Requirements
+
+Open the `requirements.txt` file and copy all the libraries there and paste it into the `requirememts.txt` file of your project
+
+
 ## Authors
 
 
